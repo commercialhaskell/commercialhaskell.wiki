@@ -16,33 +16,8 @@ A lot of of good will currently goes into trusting Hackage (1) as a
 way of uploading, (2) as an archive, (3) as quality control (none) and
 (4) as a download process. None of these are secured to any standard.
 
-This is up for discussion. Previous discussion about this issue has
-let to such ideas as:
-
-   - Make Hackage a CA and make Hackage sign packages.
-   - Add TLS support to Hackage for upload/download.
-
-In fact, the above approaches are in a process of development, but a
-couple years has gone past with no discernible progress. I argue that
-this is good; these solutions (as is) are not a good idea because:
-
-   1. We do not want to have to trust Hackage. If Hackage is compromised,
-   its signatures are worthless. A false sense of security is more
-   harmful than a keen awareness of no security.
-   2. TLS support is always good. But implementing it solo would make
-   many users feel that the entire problem is now solved. We’ve got
-   TLS, surely they must have it under control. This would be a case
-   of a poor solution preventing further interest in a good solution.
-   3. I’ve seen more than enough worrying discussion about using X and Y
-   crypto library to implement such and such cryptographic function
-   which *we should not be doing.* It is both a waste of effort and a
-   violation of the golden rule: do not implement security software
-   yourself.
-
-It seems much more safe and practical to go with package
-signing. Michael and I have discussed the following solution of
-“reviewing”. Hopefully it will be entirely unsurprising and
-obvious. It goes roughly like this:
+It seems practical to go with package
+signing. It goes roughly like this:
 
    1. When an author creates a package, they make a review of the package
    which consists of some claim about the state of the package and a
