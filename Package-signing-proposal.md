@@ -120,5 +120,7 @@ illustrative of how simple the process can be. To be clear, use of
 standard key servers with education on how to maintain a web of trust
 would be the preferred approach here.
 
+Also: http://central.sonatype.org/pages/ossrh-guide.html 
+
 Debian’s package manager:
 http://manpages.ubuntu.com/manpages/gutsy/man1/dpkg-sig.1.html
