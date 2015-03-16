@@ -15,9 +15,11 @@ Export your public key for others to see.
 ### Import someone else's key
 
 Copy the key contents into a file
+
     gpg --import filename
 
 Sign someone else's key
+
     gpg --sign-key email-address
 
 Set a trust level on someone else's key (for web of trust)
