@@ -17,11 +17,7 @@ The resulting output can be sent by email in plain text. We're going to verify i
 
 ### Read out the fingerprint
 
-Run 
-
-gpg --list-keys
-
-to see a list of keys. Then run
+Run `gpg --list-keys` to see a list of keys. Then run
 
     gpg --fingerprint the-id
 
