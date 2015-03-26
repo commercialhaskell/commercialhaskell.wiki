@@ -37,8 +37,6 @@ Mark the key as trusted marginally:
 
 ### Optional: test signing/verifying
 
-####  Create a signature
-
 You can check everything by having them sign a file like this:
 
     gpg --detach-sign --armor filename
