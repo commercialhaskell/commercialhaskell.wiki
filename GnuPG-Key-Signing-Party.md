@@ -1,0 +1,52 @@
+This document describes how to conduct and informal key signing party with a small group of individuals.
+
+### Meet with your participants
+
+Make a phone call, hangout, meet in person, etc.
+
+### Export your keys and transfer by key server or email
+
+    gpg --list-keys
+    gpg --export --armor key-id
+
+The resulting output can be sent by email in plain text. We're going to verify in the party.
+
+### Import the other person's key
+
+    gpg --import filename
+
+### Read out the fingerprint
+
+Run 
+
+gpg --list-keys
+
+to see a list of keys. Then run
+
+    gpg --fingerprint the-id
+
+to see the fingerprint of that person's key. One of you read it out and have the other confirm that you have the same fingerprint.
+
+### Sign their key after verifying the fingerprint
+
+    gpg --sign-key email-address
+
+### Trust the key
+
+Mark the key as trusted marginally:
+
+    gpg --edit-key email-address
+    gpg> trust
+    3
+
+### Optional: test signing/verifying
+
+####  Create a signature
+
+You can check everything by having them sign a file like this:
+
+    gpg --detach-sign --armor filename
+
+They send you the signature over a plaintext email and you verify it securely like this:
+
+    gpg --verify filename.asc
