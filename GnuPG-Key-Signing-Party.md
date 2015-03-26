@@ -21,7 +21,24 @@ Run `gpg --list-keys` to see a list of keys. Then run
 
     gpg --fingerprint the-id
 
-to see the fingerprint of that person's key. One of you read it out and have the other confirm that you have the same fingerprint.
+to see the fingerprint of that person's key.
+
+It might look like this:
+
+    $ gpg --list-keys
+    /home/chris/.gnupg/pubring.gpg
+    ------------------------------
+    pub   2048R/1236D555 2015-02-26
+    uid                  Dave Jones <dave@example.com>
+    sub   2048R/12341234 2015-02-26
+
+    $ gpg --fingerprint 1236D555
+    pub   2048R/1236D555 2015-02-26
+          Key fingerprint = ADD9 PB09 887P BE32 3KF9  F701 2141 7080 9616 E227
+    uid                  Dave Jones <dave@example.com>
+    sub   2048R/12341234 2015-02-26
+
+One of you read it out and have the other confirm that you have the same fingerprint.
 
 ### Sign their key after verifying the fingerprint
 
