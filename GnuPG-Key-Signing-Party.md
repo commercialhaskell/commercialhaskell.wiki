@@ -1,4 +1,4 @@
-This document describes how to conduct and informal key signing party with a small group of individuals.
+This document describes how to conduct an informal key signing party with a small group of individuals.
 
 ### Meet with your participants
 
