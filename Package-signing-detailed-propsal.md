@@ -43,7 +43,7 @@ trust.
 
 # Maintenance of package signatures
 
-We have a Github repository (maybe â€œthe indexâ€) of:
+We have a Github repository (maybe "the index") of:
 
 1. Package signatures: this indicates whether a package archive indeed
    came from the author.
