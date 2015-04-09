@@ -190,14 +190,14 @@ verify x` which:
            -> Either Problem Signature
    verify signatures validSigners ident =
        case M.lookup ident signatures of
-          Nothing -> â€¦ -- no signature for foo-1.2.3
+          Nothing -> ... -- no signature for foo-1.2.3
           Just sig ->
               case M.lookup (pkgName ident) validSigners of
-                  Nothing -> â€¦ -- no valid signers for package
+                  Nothing -> ... -- no valid signers for package
                   Just signers ->
                       if S.elem (sigSigner sig) signers
                          then Right sig
-                         else â€¦ -- creator of this signature is not valid
+                         else ... -- creator of this signature is not valid
    ```
 
    After that it's a matter of checking that the signature verifies
