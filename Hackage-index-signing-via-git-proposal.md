@@ -474,6 +474,6 @@ key.
 * Create Hackage root keys. Create Hackage snapshot key. Have snapshot
 key signed by root keys.
 * Define procedure for safe storage of root keys (likely reuse an
-  existing one).
+  existing one) and key revocation.
 * Add optional additional backend to `cabal-install`: pull package
   metadata via Git.
